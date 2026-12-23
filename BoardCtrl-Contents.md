@@ -17,6 +17,6 @@ layout: default
 
 |                       |                         |
 |:----------------------|:------------------------|
-| Game tree view <img Width = 200>| There were some tries of its performance improvement. Wrong symbol could be displayed on game title yet, but it should be OK in use as it does not affect on the information structure. |
-
-
+| Game tree view <img Width = 200>| Wish MS to improve this issue, but no hope so far. There were some tries of its performance improvement. Wrong symbol could be displayed on game title yet, but it should be OK in use as it does not affect on the information structure. |
+| OGS SGF file <img Width = 200>| applied ver 1-0-60. OGS SGF file has breached the rule of branch definition, and it cannot be fixed soon. To make the situation better, the board has added to check and fix the file. Most of the cases, it is working good but could have some exceptional cases.  |
+| Kogo's Joseki Dictionary.sgf <img Width = 200>| applied ver 1-0-60. The issue was found when working on the OGS SGF format checker above. The Joseki Dictionary is well known for long time, but seems like it also breaches the branch rule of SGF format. The issue was cross-checked by another letter counting app. For now, I do not know clearly where and how the issue is caused by, and would appreciate if someone let me know the reason. As long as The Board uses the newly revised SGF format checker, Joseki dictionary may not be open properly.     |                  
